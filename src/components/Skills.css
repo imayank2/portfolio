@@ -1,0 +1,34 @@
+.skills-section {
+  padding: 6rem 3rem;
+  background: var(--surface);
+}
+
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(130px, 1fr));
+  gap: 1rem;
+}
+
+.skill-pill {
+  border: 1px solid var(--border);
+  padding: 0.75rem 1rem;
+  text-align: center;
+  font-size: 0.78rem;
+  border-radius: 2px;
+  transition: all 0.2s;
+  background: var(--bg);
+  color: var(--muted);
+}
+.skill-pill:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+  transform: translateY(-2px);
+}
+.skill-pill.featured {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+@media (max-width: 768px) {
+  .skills-section { padding: 4rem 1.5rem; }
+}
